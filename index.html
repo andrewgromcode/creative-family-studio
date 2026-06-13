@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Family Studio — Art painted with love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesque:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cfs/styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a class="brand" href="#top"><span class="mark">CFS</span> Creative Family Studio</a>
+  <div class="nav-menu" id="navmenu">
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#artists">Artists</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#story">Our story</a>
+      <a href="#services">Services</a>
+    </div>
+    <a href="#contact" class="btn nav-cta">Get a painting <span class="arr">→</span></a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker reveal">A family of artists · Ukraine → Netherlands</span>
+      <h1 class="display reveal" data-d="1">We paint <em>honest</em>,<br>and with <span class="out">love.</span></h1>
+      <p class="lede reveal" data-d="2">Four hands, one family, ten years of color. Original oil paintings that carry a piece of our heart into your home.</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a href="#gallery" class="btn">Explore the gallery <span class="arr">→</span></a>
+        <a href="#story" class="btn ghost" style="color:var(--paper);border-color:var(--paper)">Our story</a>
+      </div>
+      <div class="hero-meta reveal" data-d="3">
+        <div><div class="n">10+</div><div class="l">years creating</div></div>
+        <div><div class="n">4</div><div class="l">artists, one family</div></div>
+        <div><div class="n">20+</div><div class="l">countries collected</div></div>
+      </div>
+    </div>
+    <div class="hero-art reveal" data-d="2">
+      <div class="frame f1"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1100&q=80&auto=format&fit=crop" alt="Vibrant abstract painting"></div>
+      <div class="frame f2"><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700&q=80&auto=format&fit=crop" alt="Floral still life"></div>
+      <div class="frame f3"><img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=700&q=80&auto=format&fit=crop" alt="Impasto palette knife painting"></div>
+      <div class="float-quote">
+        <span class="serif">"Color your life."</span>
+        <small>— Oksana Fedorova</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=1000&q=80&auto=format&fit=crop" alt="Paint and palette in the studio">
+      <div class="tag"><b>📍</b> Coevorden · The Netherlands</div>
+    </div>
+    <div class="about-text reveal" data-d="1">
+      <span class="kicker">About the studio</span>
+      <p class="lead">We are a family of artists, originally from Ukraine, now based in the Netherlands — members of the <em>Creative Collective Coevorden.</em></p>
+      <p>Our works have exhibited across the Netherlands, and our paintings have found new homes in countries all around the world.</p>
+      <p>We paint in different styles, but they are united by the passion with which we create. Because we are one family — we support and inspire each other, every single day.</p>
+      <a href="#artists" class="btn ghost">Meet the family <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARTISTS ============ -->
+<section class="sec artists" id="artists">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Our family</span>
+      <h2 class="display">Four <em>artists.</em><br>One bloodline of color.</h2>
+      <p>Three generations who feel color differently and paint in their own voice — yet share one studio, one name, and one belief: do what you love.</p>
+    </div>
+    <div class="artist-grid">
+
+      <article class="artist reveal" data-name="Oksana Fedorova" data-role="Impasto · palette knife"
+        data-bio="Studied Petrykivka painting for 5 years. After her child was born she tried oil — and it changed her life forever. She paints deep impasto, mostly with a palette knife, in saturated, brilliant color. Her credo: Color your life."
+        data-ig="https://www.instagram.com/ksunfedorova/profilecard">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700&q=80&auto=format&fit=crop" alt="Oksana Fedorova work">
+        <div class="ov">
+          <div class="role">Impasto · palette knife</div>
+          <h3>Oksana<br>Fedorova</h3>
+          <p class="bio"></p>
+          <span class="ig">Instagram ↗</span>
+        </div>
+      </article>
+
+      <article class="artist reveal" data-d="1" data-name="Dmitry Fedorov" data-role="Impressionist · plein air"
+        data-bio="Artist and illustrator. A self-taught painter who became a professional by constantly studying the theory, history and technique of painting. Inspired by the Impressionists, he loves to work en plein air — chasing the elusive moment of natural light."
+        data-ig="https://www.instagram.com/dmitry.art.fedorov/profilecard">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=700&q=80&auto=format&fit=crop" alt="Dmitry Fedorov work">
+        <div class="ov">
+          <div class="role">Impressionist · plein air</div>
+          <h3>Dmitry<br>Fedorov</h3>
+          <p class="bio"></p>
+          <span class="ig">Instagram ↗</span>
+        </div>
+      </article>
+
+      <article class="artist reveal" data-d="2" data-name="Tanya Fedorova" data-role="3rd generation · self-taught"
+        data-bio="Daughter of Oksana and Dmitry — a hereditary artist of the third generation. Tanya has autism and does not speak, but expresses every emotion through drawing. She draws every day, with any material she can find, and has won many competitions and held personal exhibitions. She reminds us all to do what we love."
+        data-ig="https://www.instagram.com/tanyki_artist/profilecard">
+        <img src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=700&q=80&auto=format&fit=crop" alt="Tanya Fedorova work">
+        <div class="ov">
+          <div class="role">3rd generation</div>
+          <h3>Tanya<br>Fedorova</h3>
+          <p class="bio"></p>
+          <span class="ig">Instagram ↗</span>
+        </div>
+      </article>
+
+      <article class="artist mem reveal" data-d="3" data-name="Alexander Gromovoy" data-role="Pointillism · in memory"
+        data-bio="Father of Oksana. From a small village, he drew so talentedly his teacher said: 'I can't teach you — you draw better than me.' A driver all his life, he painted the sea, cities and portraits in the rare technique of pointillism, and wrote poetry. He passed away on June 2, 2022, but lives on in his works and our hearts.">
+        <span class="ribbon">In loving memory</span>
+        <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?w=700&q=80&auto=format&fit=crop" alt="Alexander Gromovoy work">
+        <div class="ov">
+          <div class="role">Pointillism · 1948—2022</div>
+          <h3>Alexander<br>Gromovoy</h3>
+          <p class="bio"></p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="sec gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="kicker">Gallery</span>
+        <h2 class="display">Paintings looking<br>for a <em>wall.</em></h2>
+      </div>
+      <div class="filters" id="filters">
+        <button class="on" data-f="all">All</button>
+        <button data-f="abstract">Abstract</button>
+        <button data-f="floral">Floral</button>
+        <button data-f="landscape">Landscape</button>
+        <button data-f="classic">Classic</button>
+      </div>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="sec story" id="story">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Our story</span>
+      <h2 class="display">It all started<br>with a <em>desire…</em></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="tl-row reveal">
+        <div class="tl-media"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=1000&q=80&auto=format&fit=crop" alt="A creative workshop"></div>
+        <div class="tl-text">
+          <div class="tl-step">01</div>
+          <h3>An apartment full of paintings</h3>
+          <p>We all draw in different styles and feel color differently — but we were united by the love for this hobby. Our apartment became a true creative workshop. When the paintings piled up, we decided to try selling them. That's where our story as a team began.</p>
+        </div>
+      </div>
+
+      <div class="tl-row reveal">
+        <div class="tl-media"><img src="https://images.unsplash.com/photo-1525909002-1b05e0c869d8?w=1000&q=80&auto=format&fit=crop" alt="Color and process"></div>
+        <div class="tl-text">
+          <div class="tl-step">02</div>
+          <h3>Four palms, one Etsy store</h3>
+          <p>For our first online store we asked: what tells our story best? The answer — we paint with our hands, and as a family we hold each other's hands. Four palms appeared, and became our logo. Over ten years we grew through ups and downs, a pandemic, a war, and the loss of a team member.</p>
+        </div>
+      </div>
+
+      <div class="tl-row reveal">
+        <div class="tl-media"><img src="https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e?w=1000&q=80&auto=format&fit=crop" alt="Art in a home"></div>
+        <div class="tl-text">
+          <div class="tl-step">03</div>
+          <h3>Love & passion you can feel</h3>
+          <p>We were featured on television in Ukraine and the Netherlands, joined exhibitions and street fairs, and sold paintings around the world. We lost our shop and some works in the move — and rebuilt. This is our calling. We hope the love we put into every painting is felt in your home. A piece of our heart can be with you.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">What we offer</span>
+      <h2 class="display">Bring the studio<br><em>home.</em></h2>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <img src="https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e?w=900&q=80&auto=format&fit=crop" alt="">
+        <div class="num">01</div>
+        <h3>Original paintings</h3>
+        <p>One-of-a-kind oils in impasto, impressionist and pointillist styles. Shipped worldwide, ready to hang.</p>
+        <a href="#contact" class="go">Commission a piece →</a>
+      </article>
+      <article class="svc reveal" data-d="1">
+        <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=900&q=80&auto=format&fit=crop" alt="">
+        <div class="num">02</div>
+        <h3>Master classes</h3>
+        <p>Hands-on painting workshops for children and adults — discover your own color, led by Oksana.</p>
+        <a href="#contact" class="go">Book a class →</a>
+      </article>
+      <article class="svc reveal" data-d="2">
+        <img src="https://images.unsplash.com/photo-1572947650440-e8a97ef053b2?w=900&q=80&auto=format&fit=crop" alt="">
+        <div class="num">03</div>
+        <h3>Exhibitions & events</h3>
+        <p>Meet us at fairs and shows across the Netherlands, or invite the studio to your next event.</p>
+        <a href="#contact" class="go">Invite us →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="kicker">Get in touch</span>
+      <h2 class="display">Let's put a piece<br>of our <em>heart</em><br>on your wall.</h2>
+      <p class="sub">Commissions, master classes, exhibitions — or just to say hello. We'd love to hear from you.</p>
+      <div class="contact-info">
+        <div class="ci"><div class="ic">✉️</div><div><div class="l">Email</div><a class="v" href="mailto:creativefamily.nl@gmail.com">creativefamily.nl@gmail.com</a></div></div>
+        <div class="ci"><div class="ic">📞</div><div><div class="l">Phone</div><a class="v" href="tel:+31645519394">+31 6 45519394</a></div></div>
+        <div class="ci"><div class="ic">📍</div><div><div class="l">Studio</div><div class="v">Sallandsestraat 5, 7741 HL Coevorden, NL</div></div></div>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/creative_family_studio/" target="_blank" rel="noopener">IG</a>
+        <a href="https://www.facebook.com/familyofart" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.tiktok.com/@creativefamilystudio" target="_blank" rel="noopener">TT</a>
+      </div>
+    </div>
+    <form class="form reveal" data-d="1" id="form" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Jane Doe">
+        <div class="msg">Please tell us your name.</div>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@email.com">
+        <div class="msg">A valid email helps us reply.</div>
+      </div>
+      <div class="field">
+        <label for="topic">I'm interested in</label>
+        <input id="topic" name="topic" type="text" placeholder="A commission / a master class / an exhibition">
+        <div class="msg">Let us know what you're after.</div>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about the painting you're dreaming of…"></textarea>
+        <div class="msg">A few words, please.</div>
+      </div>
+      <button type="submit" class="btn">Send message <span class="arr">→</span></button>
+      <div class="ok" id="formok">
+        <div class="big">Thank you! 🎨</div>
+        <div>Your message is on its way. We'll be in touch very soon.</div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="#top"><span class="mark">CFS</span> Creative Family Studio</a>
+    <small>Painted with love · Ukraine → Netherlands · © 2026 Creative Family Studio</small>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb">
+  <button class="x" id="lbx" aria-label="Close">×</button>
+  <button class="nav-arrow prev" id="lbprev" aria-label="Previous">‹</button>
+  <img id="lbimg" alt="">
+  <button class="nav-arrow next" id="lbnext" aria-label="Next">›</button>
+  <div class="lb-cap" id="lbcap"></div>
+</div>
+
+
+<script src="cfs/app.js"></script>
+
+</body>
+</html>
